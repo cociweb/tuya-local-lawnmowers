@@ -1,6 +1,6 @@
 fuzzywuzzy
 levenshtein
-homeassistant>=2026.10.4  # Minimum version with good component support
+homeassistant>=2026.12.0  # Minimum version with good component support
 pytest-homeassistant-custom-component==0.13.375
 pytest
 pytest-asyncio
