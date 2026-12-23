@@ -6,7 +6,7 @@ pytest
 pytest-asyncio
 pytest-cov
 ruff
-tinytuya~=1.21.2
+tinytuya~=1.22.0
 tuya-device-sharing-sdk~=0.2.15
 yamllint
 
